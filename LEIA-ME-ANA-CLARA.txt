@@ -1,0 +1,4 @@
+Álbum Ana Clara — 15 anos
+ID Supabase: ana-clara
+Substitua assets/moldura.png pela arte personalizada.
+O convidado pode escolher com ou sem moldura antes de compartilhar ou publicar. Ambas as opções mantêm o formato 9:16 do editor. Fechar o editor descarta a foto atual.
